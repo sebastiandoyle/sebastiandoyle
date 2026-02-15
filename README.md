@@ -1,34 +1,18 @@
-# Hey, I'm Seb.
+# Sebastian Doyle
 
-Law degree holder who'd rather write Python than briefs. I build things that automate the boring parts of legal work, ship iOS apps while I sleep (literally — autonomous coding loops), and occasionally train ML models to read contracts faster than junior associates.
+**I build systems that turn AI capabilities into shipped products.**
 
-## What I'm Working On
+Law graduate turned AI systems engineer. I close the gap between "we should use AI" and "it's in production."
 
-**25+ iOS apps** on the App Store — each one built, tested, screenshotted, and submitted through a fully automated pipeline I engineered. The pipeline is honestly more interesting than most of the apps.
+## Featured Projects
 
-**Legal document classification** — Built ML classifiers at a mining company that categorized compliance documents. Watching lawyers realize a script could do in seconds what took them hours was... fun.
+| Project | What it does | Stack |
+|---------|-------------|-------|
+| [Narrative Assembly](https://github.com/sebastiandoyle/narrative-assembly) | Media literacy tool — NLP-powered BBC transcript search with real user research | Next.js, NLP, Vitest |
+| [App Pipeline (Foundry)](https://github.com/sebastiandoyle/foundry) | Autonomous iOS app factory — 25 apps shipped while sleeping | Swift, Claude Code, Fastlane |
+| [Debate Analysis](https://github.com/sebastiandoyle/debate-analysis) | 60 years of presidential debates, every word scored for sentiment | Python, NLP, scikit-learn |
+| [Propaganda Machine](https://github.com/sebastiandoyle/propaganda-machine) | Proves country-comparison propaganda works in any direction | Python, GPT, PIL |
+| [Claude Bridge](https://github.com/sebastiandoyle/claude-bridge) | Flask bridge that lets ChatGPT talk to Claude Code CLI | Python, Flask |
+| [Voice Void](https://sebastiandoyle.vercel.app/void) | Speak a description, watch it materialize as a live React component | Next.js, OpenAI, Web Speech |
 
-**Autonomous dev workflows** — A coding loop that ships code while I'm AFK. 452 tests, circuit breaker patterns, dual-condition exit gates. The interesting part isn't the AI — it's the reliability engineering.
-
-## Selected Projects
-
-| Project | What It Does |
-|---------|-------------|
-| [**debate-analysis**](https://github.com/sebastiandoyle/debate-analysis) | NLP sentiment analysis across 60+ years of presidential debates |
-| [**workout-system**](https://github.com/sebastiandoyle/workout-system) | Beat-synced workout audio with voice cues, tones, and timing locked to BPM |
-| [**claude-bridge**](https://github.com/sebastiandoyle/claude-bridge) | HTTP API bridge that lets ChatGPT talk to Claude Code CLI |
-| [**screenshot-showcase**](https://github.com/sebastiandoyle/screenshot-showcase) | 10 different approaches to App Store screenshot generation |
-| [**pocketbreath**](https://github.com/sebastiandoyle/pocketbreath) | An octopus guides your breathing with haptic feedback |
-| [**negotiationroleplay**](https://github.com/sebastiandoyle/negotiationroleplay) | GPT-powered negotiation sim — practice before the real thing |
-| [**tiktok-animations**](https://github.com/sebastiandoyle/tiktok-animations) | 14 p5.js animations for vertical video content |
-| [**meditation-api**](https://github.com/sebastiandoyle/meditation-api) | Serverless meditation generator on Cloudflare Workers |
-
-## Stack
-
-`Python` `Swift` `JavaScript` `TypeScript` `SQL` `R` `scikit-learn` `NLP` `SwiftUI` `Fastlane` `Cloudflare Workers` `Bash`
-
-## Background
-
-**LLB (Hons) + BBus (Economics)**, QUT. Previously compliance automation at Peabody Energy, workforce transformation at Deloitte (Defence clients), legal ops automation at a law firm. Scaled a D2C platform to 200k+ followers with zero paid ads.
-
-I'm interested in where law meets technology — dispute resolution infrastructure, compliance automation, and making legal processes less painful for everyone involved.
+[Portfolio](https://sebastiandoyle.vercel.app) · [LinkedIn](https://linkedin.com/in/sebastiandoyle) · sebastian.doyle@outlook.com
